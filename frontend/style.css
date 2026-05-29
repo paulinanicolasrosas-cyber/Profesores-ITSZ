@@ -1,0 +1,380 @@
+/* =========================================
+   Variables Globales y Paleta de Colores
+   ========================================= */
+:root {
+    --primary-color: #0056b3; /* Azul institucional */
+    --secondary-color: #f8f9fa;
+    --text-dark: #333333;
+    --text-muted: #6c757d;
+    --border-color: #e9ecef;
+    --success-color: #28a745;
+    --warning-color: #ffc107;
+    --danger-color: #dc3545;
+    --bg-color: #f4f6f9;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-dark);
+    line-height: 1.6;
+}
+
+/* =========================================
+   Utilidades Generales
+   ========================================= */
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.card {
+    background: #ffffff;
+    border-radius: 8px;
+    padding: 20px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+    margin-bottom: 20px;
+    border: 1px solid var(--border-color);
+}
+
+.btn-primary {
+    background: var(--primary-color);
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    font-size: 1rem;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.btn-primary:hover {
+    background: #004494;
+}
+
+.btn-full {
+    width: 100%;
+    margin-top: 10px;
+}
+
+/* =========================================
+   Pantalla de Login (index.html)
+   ========================================= */
+.login-card {
+    max-width: 400px;
+    width: 100%;
+    text-align: center;
+    padding: 40px 30px;
+}
+
+.login-card h2 {
+    color: var(--primary-color);
+    margin-bottom: 20px;
+}
+
+.form-group {
+    margin-bottom: 15px;
+    text-align: left;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: 500;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid var(--border-color);
+    border-radius: 5px;
+    outline: none;
+}
+
+.footer-text {
+    margin-top: 15px;
+    font-size: 0.9rem;
+}
+
+/* =========================================
+   Navegación Superior (perfil.html)
+   ========================================= */
+.navbar {
+    background-color: #ffffff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 50px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.nav-brand {
+    font-size: 1.5rem;
+    color: var(--primary-color);
+}
+
+.nav-search {
+    display: flex;
+    width: 40%;
+}
+
+.nav-search input {
+    width: 100%;
+    padding: 10px 15px;
+    border: 1px solid var(--border-color);
+    border-radius: 20px 0 0 20px;
+    outline: none;
+}
+
+.nav-search button {
+    padding: 10px 20px;
+    background: var(--primary-color);
+    color: white;
+    border: none;
+    border-radius: 0 20px 20px 0;
+    cursor: pointer;
+}
+
+.nav-user {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: 500;
+}
+
+.nav-user i {
+    font-size: 1.5rem;
+    color: var(--primary-color);
+}
+
+/* =========================================
+   Cabecera del Profesor
+   ========================================= */
+.prof-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 20px;
+}
+
+.prof-info h1 {
+    font-size: 2rem;
+    margin-bottom: 5px;
+}
+
+.subtitle {
+    color: var(--text-muted);
+    margin-bottom: 15px;
+}
+
+.tags {
+    display: flex;
+    gap: 10px;
+}
+
+.tag {
+    background: var(--secondary-color);
+    padding: 5px 12px;
+    border-radius: 15px;
+    font-size: 0.85rem;
+    color: var(--primary-color);
+    border: 1px solid var(--border-color);
+}
+
+.prof-score {
+    text-align: center;
+}
+
+.score-circle {
+    display: flex;
+    align-items: baseline;
+    justify-content: center;
+    background: var(--primary-color);
+    color: white;
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    margin-bottom: 10px;
+}
+
+.score-circle h2 {
+    font-size: 2.5rem;
+    line-height: 100px;
+}
+
+/* =========================================
+   Sección de Estadísticas
+   ========================================= */
+.stats-section {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.stats-grid {
+    flex: 1;
+    display: grid;
+    gap: 15px;
+    padding-right: 40px;
+    border-right: 1px solid var(--border-color);
+}
+
+.stat-item span {
+    display: block;
+    font-size: 0.9rem;
+    margin-bottom: 5px;
+    font-weight: 600;
+}
+
+.progress-bar {
+    width: 100%;
+    height: 10px;
+    background: var(--border-color);
+    border-radius: 5px;
+    overflow: hidden;
+}
+
+.progress-bar .fill {
+    height: 100%;
+    background: var(--success-color);
+}
+
+.progress-bar .fill.alert {
+    background: var(--warning-color);
+}
+
+.action-area {
+    padding-left: 40px;
+}
+
+/* =========================================
+   Sección de Comentarios
+   ========================================= */
+.comments-section h3 {
+    margin: 30px 0 15px 0;
+}
+
+.comment-header {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 15px;
+}
+
+.user-meta {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.user-meta i {
+    font-size: 2rem;
+    color: var(--text-muted);
+}
+
+.date {
+    display: block;
+    font-size: 0.8rem;
+    color: var(--text-muted);
+}
+
+.comment-rating {
+    color: var(--warning-color);
+}
+
+.comment-body {
+    margin-bottom: 15px;
+}
+
+.comment-actions {
+    display: flex;
+    gap: 15px;
+    border-top: 1px solid var(--border-color);
+    padding-top: 10px;
+}
+
+.btn-icon {
+    background: none;
+    border: none;
+    color: var(--text-muted);
+    cursor: pointer;
+    font-size: 0.9rem;
+}
+
+.btn-icon:hover {
+    color: var(--primary-color);
+}
+
+.btn-report:hover {
+    color: var(--danger-color);
+}
+
+/* =========================================
+   Footer
+   ========================================= */
+footer {
+    text-align: center;
+    padding: 40px 20px;
+    color: var(--text-muted);
+    font-size: 0.9rem;
+}
+
+/* =========================================
+   Ventana Emergente (Modal)
+   ========================================= */
+.modal {
+    display: none; /* Oculto por defecto */
+    position: fixed;
+    z-index: 1000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0,0,0,0.6); /* Fondo oscuro semitransparente */
+    align-items: center;
+    justify-content: center;
+}
+
+.modal-content {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 8px;
+    max-width: 500px;
+    width: 90%;
+    position: relative;
+}
+
+.close-modal {
+    position: absolute;
+    right: 20px;
+    top: 15px;
+    font-size: 28px;
+    font-weight: bold;
+    color: var(--text-muted);
+    cursor: pointer;
+}
+
+.close-modal:hover {
+    color: var(--danger-color);
+}
+
+/* Botones bloqueados (cuando ya se dio like o se reportó) */
+.btn-icon.disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+    background-color: #f0f0f0;
+}
+
+
+.btn-primary { background-color: #007bff; color: white; padding: 10px 20px; border: none; border-radius: 5px; cursor: pointer; }
+.card { background: white; border: 1px solid #eee; }
+.navbar { background: #333; color: white; padding: 15px; display: flex; justify-content: space-between; }

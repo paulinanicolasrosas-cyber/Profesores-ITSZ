@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crear Cuenta | ProfesoresITSZ</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        body { display: flex; align-items: center; justify-content: center; height: 100vh; margin: 0; background-color: var(--bg-color); }
+    </style>
+</head>
+<body>
+
+    <div class="card login-card">
+        <h2>Profesores<b>ITSZ</b></h2>
+        <p class="subtitle">Únete a la comunidad estudiantil</p>
+        
+        <form id="registroForm">
+            <div class="form-group">
+                <label for="regEmail">Correo Institucional</label>
+                <input type="email" id="regEmail" placeholder="ejemplo@zongolica.tecnm.mx" required>
+            </div>
+            <div class="form-group">
+                <label for="regUsuario">Nombre de Usuario (Anónimo)</label>
+                <input type="text" id="regUsuario" placeholder="Ej. EstudianteSistemas" required>
+            </div>
+            <div class="form-group">
+                <label for="regPassword">Contraseña</label>
+                <input type="password" id="regPassword" placeholder="••••••••" required>
+            </div>
+            <button type="submit" class="btn-primary btn-full">Crear Cuenta</button>
+        </form>
+
+        <div class="footer-text">
+            ¿Ya tienes cuenta? <a href="index.html" style="color: var(--primary-color);">Inicia Sesión aquí</a>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inicio | ProfesoresITSZ</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        /* Ajustes rápidos para que el home se vea profesional */
+        .search-container { max-width: 600px; margin: 0 auto 50px auto; display: flex; gap: 10px; }
+        .search-container input { width: 100%; padding: 15px; border-radius: 25px; border: 1px solid #ccc; outline: none; }
+        .search-container button { padding: 0 20px; border-radius: 25px; border: none; background: #007bff; color: white; cursor: pointer; }
+        .grid-catalogo { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; padding: 0 20px; }
+        .card { background: white; padding: 20px; border-radius: 15px; box-shadow: 0 4px 6px rgba(0,0,0,0.1); text-align: center; }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar" style="background: #333; color: white; padding: 15px; display: flex; justify-content: space-between; align-items: center;">
+        <div class="nav-brand">Profesores<b>ITSZ</b></div>
+        <div class="nav-user">
+            <span>Hola, Estudiante</span>
+            <a href="../backend/logout.php" style="color: white; margin-left: 15px;"><i class="fas fa-sign-out-alt"></i></a>
+        </div>
+    </nav>
+
+    <main style="text-align: center; padding: 50px 20px;">
+        <h1 style="font-size: 2.5rem; margin-bottom: 10px;">Encuentra y Evalúa a tus Profesores</h1>
+        <p style="color: #666; margin-bottom: 30px;">Ayuda a otros estudiantes compartiendo tu experiencia</p>
+
+        <div class="nav-search search-container">
+            <input type="text" id="homeSearch" placeholder="Buscar por nombre (ej. Ricardo, Humberto)...">
+            <button class="btn-search"><i class="fas fa-search"></i></button>
+        </div>
+
+        <h2 style="text-align: left; margin-left: 20px; margin-bottom: 20px;">Profesores Disponibles</h2>
+        
+        <div id="catalogo-docentes" class="grid-catalogo">
+            </div>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>

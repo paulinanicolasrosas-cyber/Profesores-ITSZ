@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Perfil del Docente | ProfesoresITSZ</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="nav-brand">Profesores<b>ITSZ</b></div>
+        
+        <div class="nav-search">
+            <input type="text" placeholder="Buscar docentes...">
+            <button><i class="fas fa-search"></i></button>
+        </div>
+        
+        <div class="nav-user" style="display: flex; align-items: center; gap: 15px;">
+            <span>Hola, Estudiante</span>
+            
+            <a href="../backend/logout.php" title="Cerrar Sesión" style="color: white; text-decoration: none; cursor: pointer;">
+                <i class="fas fa-sign-out-alt"></i>
+            </a>
+            
+            <i class="fas fa-user-circle" style="font-size: 1.5rem;"></i>
+        </div>
+    </nav>
+
+    <main class="container">
+        
+        <header class="prof-header card">
+            <div class="prof-info">
+                <h1>Cargando nombre...</h1>
+                <p class="subtitle">Cargando departamento...</p>
+                <div class="tags">
+                    </div>
+            </div>
+            <div class="prof-score">
+                <div class="score-circle">
+                    <h2>0.0</h2>
+                    <span>/ 5.0</span>
+                </div>
+                <p>Aún sin reseñas</p>
+            </div>
+        </header>
+
+        <section class="stats-section card">
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <span>Calidad de Enseñanza</span>
+                    <div class="progress-bar"><div class="fill" style="width: 0%;"></div></div>
+                </div>
+                <div class="stat-item">
+                    <span>Claridad en Explicaciones</span>
+                    <div class="progress-bar"><div class="fill" style="width: 0%;"></div></div>
+                </div>
+                <div class="stat-item">
+                    <span>Nivel de Dificultad</span>
+                    <div class="progress-bar"><div class="fill alert" style="width: 0%;"></div></div>
+                </div>
+            </div>
+            <div class="action-area">
+                <button class="btn-primary" id="btnCalificar"><i class="fas fa-star"></i> Calificar Docente</button>
+            </div>
+        </section>
+
+        <section class="comments-section">
+            <h3>Comentarios Recientes</h3>
+            </section>
+    </main>
+
+    <div id="modalCalificar" class="modal">
+        <div class="modal-content card">
+            <span class="close-modal">&times;</span>
+            <h2>Evaluar Docente</h2>
+            <p class="subtitle">Tu opinión será completamente anónima.</p>
+            
+            <form id="formCalificacion">
+                <div class="form-group">
+                    <label>Calidad de Enseñanza (1 al 5)</label>
+                    <input type="number" id="calidadEns" min="1" max="5" placeholder="Ej. 5" required>
+                </div>
+                <div class="form-group">
+                    <label>Claridad en Explicaciones (1 al 5)</label>
+                    <input type="number" id="claridadExp" min="1" max="5" placeholder="Ej. 4" required>
+                </div>
+                <div class="form-group">
+                    <label>Nivel de Dificultad (1 al 5)</label>
+                    <input type="number" id="nivelDif" min="1" max="5" placeholder="Ej. 5" required>
+                </div>
+                <div class="form-group">
+                    <label>Reseña escrita</label>
+                    <textarea id="textoComentario" rows="4" placeholder="¿Cómo fue tu experiencia en su clase?" required style="width: 100%; padding: 10px; border: 1px solid var(--border-color); border-radius: 5px; outline: none;"></textarea>
+                </div>
+                <button type="submit" class="btn-primary btn-full">Publicar Calificación</button>
+            </form>
+        </div>
+    </div>
+
+    <footer>
+        <p>Instituto Tecnológico Superior de Zongolica</p>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
